@@ -3,7 +3,7 @@ import Link from "next/link";
 import EndOfTenancyForm from "./end-of-tenancy-form";
 
 export const metadata: Metadata = {
-  title: "End of Tenancy Cleaning Christchurch | Syme Cleaning",
+  title: "End of Tenancy Cleaning Christchurch",
   description: "End of tenancy cleaning in Christchurch with a bond-back cleaning guarantee on included cleaning work. Carpet, window and oven cleaning available as add-ons.",
 };
 

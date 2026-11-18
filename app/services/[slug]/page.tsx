@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import QuoteForm from "../../quote-form";
@@ -58,11 +59,39 @@ const serviceData = {
 
 type ServiceSlug = keyof typeof serviceData;
 
+type ServicePageProps = { params: Promise<{ slug: string }> };
+
+const serviceMetadata: Record<ServiceSlug, { title: string; description: string }> = {
+  "window-cleaning": {
+    title: "Window Cleaning Christchurch",
+    description: "Interior and exterior window cleaning for Christchurch homes and businesses. Get a quote for single- or double-storey windows.",
+  },
+  "carpet-cleaning": {
+    title: "Carpet Cleaning Christchurch",
+    description: "Professional hot-water extraction carpet cleaning in Christchurch for homes, rentals and workplaces. Standard spot treatment included. Get a free quote.",
+  },
+  "commercial-cleaning": {
+    title: "Commercial Cleaning Christchurch",
+    description: "Regular office and commercial cleaning in Christchurch with flexible scheduling and a written scope. Book a free site walkthrough.",
+  },
+  "upholstery-cleaning": {
+    title: "Upholstery Cleaning Christchurch",
+    description: "Professional upholstery cleaning for suitable fabric sofas, chairs and office furniture in Christchurch. Send a photo for a quote.",
+  },
+};
+
+export async function generateMetadata({ params }: ServicePageProps): Promise<Metadata> {
+  const { slug } = await params;
+  if (!Object.hasOwn(serviceMetadata, slug)) notFound();
+
+  return serviceMetadata[slug as ServiceSlug];
+}
+
 export function generateStaticParams() {
   return Object.keys(serviceData).map((slug) => ({ slug }));
 }
 
-export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function ServicePage({ params }: ServicePageProps) {
   const { slug } = await params;
   const service = serviceData[slug as ServiceSlug];
   if (!service) notFound();

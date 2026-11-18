@@ -42,8 +42,8 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <div className="eyebrow"><span className="status-dot" /> Christchurch cleaning specialists</div>
-          <h1>Specialist cleaning.<br /><span>Clear from the start.</span></h1>
-          <p>Carpet and upholstery, windows, move-out cleans, builders’ cleans and commercial cleaning—with straightforward quotes and one local point of contact.</p>
+          <h1>Carpet &amp; window cleaning in Christchurch</h1>
+          <p><strong>Clear from the start.</strong> Carpet and upholstery, windows, move-out cleans, builders’ cleans and commercial cleaning—with straightforward quotes and one local point of contact.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#quote">Get a free quote <span aria-hidden="true">→</span></a>
             <a className="button button-quiet" href="#services">Explore our services</a>
