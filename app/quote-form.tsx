@@ -51,12 +51,12 @@ export default function QuoteForm() {
           </optgroup>
           <option>More than one service / not sure</option>
         </select></label>
-        <label>Address<input name="address" autoComplete="street-address" placeholder="Street address and suburb" required /></label>
+        <label>Suburb or address (optional)<input name="address" autoComplete="street-address" placeholder="e.g. Burwood" /></label>
       </div>
       <label>What would you like cleaned?<textarea name="details" rows={4} placeholder="A few details help us quote accurately…" /></label>
       <button className="button button-dark" type="submit" disabled={status === "submitting"}>{status === "submitting" ? "Sending your request…" : <>Get my free quote <span aria-hidden="true">→</span></>}</button>
       {status === "error" && <p className="form-error" role="alert">That did not send. Please try again, or call Daniel on <a href="tel:0224221696">022 422 1696</a>.</p>}
-      <small>No spam. Just a helpful reply about your cleaning job.</small>
+      <small>No spam. Just a helpful reply about your cleaning job. Your full address and extra details are optional.</small>
     </form>
   );
 }
