@@ -46,7 +46,7 @@ export default function Home() {
           <p><strong>Clear from the start.</strong> Professional carpet, upholstery and window cleaning for Christchurch homes, with straightforward quotes and one local point of contact.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#quote">Get a free quote <span aria-hidden="true">→</span></a>
-            <a className="button button-quiet" href="tel:0224221696">Call or text Daniel</a>
+            <a className="button button-quiet" href="sms:0224221696">Text Daniel</a>
           </div>
           <div className="hero-proof">
             <span className="stars" aria-label="Five stars">★★★★★</span><a className="reviews-link" href="https://www.google.com/maps/search/?api=1&amp;query=Syme%20Cleaning%20Christchurch" target="_blank" rel="noopener noreferrer">Read Google reviews ↗</a><span className="proof-divider" /><span>Fully insured</span>
