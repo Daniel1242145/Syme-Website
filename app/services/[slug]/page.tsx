@@ -110,7 +110,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
         <h1>{service.title}</h1>
         <p>{service.intro}</p>
         <div className="service-price">{service.price}</div>
-        <div className="hero-actions service-hero-actions"><a className="button button-primary" href="#service-quote">Get a free quote <span aria-hidden="true">→</span></a><a className="button button-quiet" href="tel:0224221696">Call or text Daniel</a></div>
+        <div className="hero-actions service-hero-actions"><a className="button button-primary" href="#service-quote">Get a free quote <span aria-hidden="true">→</span></a><a className="button button-quiet" href="sms:0224221696">Text Daniel</a></div>
       </section>
 
       <section className="review-marquee" aria-label="Customer reviews">
