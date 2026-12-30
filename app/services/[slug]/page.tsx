@@ -26,7 +26,7 @@ const serviceData = {
     eyebrow: "Fresh, practical carpet care",
     title: "Carpet cleaning",
     intro: "Professional carpet cleaning for Christchurch homes, rentals and workplaces, with standard spot treatment and clear expectations before we begin.",
-    price: "Home packages from $139",
+    price: "2-bedroom carpet cleans from $149",
     includes: ["Professional hot-water extraction", "Free standard spot treatment", "Deodoriser included in selected packages", "Residential and commercial carpet care"],
     note: "We inspect the carpet, treat suitable spots and professionally clean the agreed areas. Specialist stain treatment, heavy soiling and additional rooms may cost extra, and we'll confirm this before starting. Most carpets take approximately 2–4 hours to dry.",
     quoteTitle: "Ready for clean carpets?",
@@ -110,7 +110,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
         <h1>{service.title}</h1>
         <p>{service.intro}</p>
         <div className="service-price">{service.price}</div>
-        <a className="button button-primary" href="#service-quote">Get a free quote →</a>
+        <div className="hero-actions service-hero-actions"><a className="button button-primary" href="#service-quote">Get a free quote <span aria-hidden="true">→</span></a><a className="button button-quiet" href="tel:0224221696">Call or text Daniel</a></div>
       </section>
 
       <section className="review-marquee" aria-label="Customer reviews">
@@ -132,7 +132,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
       </section>
 
       <section className="quote-section service-quote" id="service-quote">
-        <div className="quote-intro"><span className="kicker kicker-light">Quick quote</span><h2>{service.quoteTitle}</h2><p>{service.quoteCopy}</p><ul className="trust-list"><li><span>✓</span> 5-star Google reviews</li><li><span>✓</span> Fully insured</li><li><span>✓</span> Local, owner-led service</li></ul></div>
+        <div className="quote-intro"><span className="kicker kicker-light">Quick quote</span><h2>{service.quoteTitle}</h2><p>{service.quoteCopy}</p><ul className="trust-list"><li><span>✓</span> <a className="reviews-link" href="https://www.google.com/maps/search/?api=1&amp;query=Syme%20Cleaning%20Christchurch" target="_blank" rel="noopener noreferrer">Read our Google reviews ↗</a></li><li><span>✓</span> Fully insured</li><li><span>✓</span> Local, owner-led service</li></ul></div>
         <QuoteForm />
       </section>
 
