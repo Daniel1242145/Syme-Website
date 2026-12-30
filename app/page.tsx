@@ -43,13 +43,13 @@ export default function Home() {
         <div className="hero-copy">
           <div className="eyebrow"><span className="status-dot" /> Christchurch cleaning specialists</div>
           <h1>Carpet &amp; window cleaning in Christchurch</h1>
-          <p><strong>Clear from the start.</strong> Carpet and upholstery, windows, move-out cleans, builders’ cleans and commercial cleaning—with straightforward quotes and one local point of contact.</p>
+          <p><strong>Clear from the start.</strong> Professional carpet, upholstery and window cleaning for Christchurch homes, with straightforward quotes and one local point of contact.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#quote">Get a free quote <span aria-hidden="true">→</span></a>
-            <a className="button button-quiet" href="#services">Explore our services</a>
+            <a className="button button-quiet" href="tel:0224221696">Call or text Daniel</a>
           </div>
           <div className="hero-proof">
-            <span className="stars" aria-label="Five stars">★★★★★</span><span>5-star Google reviews</span><span className="proof-divider" /><span>Fully insured</span>
+            <span className="stars" aria-label="Five stars">★★★★★</span><a className="reviews-link" href="https://www.google.com/maps/search/?api=1&amp;query=Syme%20Cleaning%20Christchurch" target="_blank" rel="noopener noreferrer">Read Google reviews ↗</a><span className="proof-divider" /><span>Fully insured</span>
           </div>
         </div>
         <div className="before-after" aria-label="Window cleaning before and after">
@@ -125,7 +125,7 @@ export default function Home() {
       <section className="quote-section" id="quote">
         <div className="quote-intro">
           <span className="kicker kicker-light">Quick quote</span><h2>Tell us what needs cleaning.</h2>
-          <p>No long forms and no pressure. Send the basics and Daniel will come back to you with a clear next step.</p>
+          <p>Name, phone and the service you need are enough to start. Add your suburb or job details if they’re handy.</p>
           <ul className="trust-list"><li><span>✓</span> Locally owned and owner-led</li><li><span>✓</span> Fully insured</li><li><span>✓</span> Professional service</li><li><span>✓</span> Christchurch and surrounding areas</li></ul>
         </div>
         <QuoteForm />
