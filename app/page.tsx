@@ -11,7 +11,8 @@ const reviews = [
 const cleaningServices = [
   ["01", "Carpet & upholstery", "Specialist carpet and fabric furniture care for homes, rentals and workplaces.", "/services/carpet-cleaning"],
   ["02", "Window cleaning", "Interior and exterior window cleaning for homes and businesses.", "/services/window-cleaning"],
-  ["03", "Move-out & property handover", "End-of-tenancy cleans for rentals, plus builders’ and project handover cleans.", "/end-of-tenancy-cleaning"],
+  ["03", "End-of-tenancy cleans", "Move-out cleaning for rentals, with carpet and window cleaning available as add-ons.", "/end-of-tenancy-cleaning"],
+  ["04", "Builders’ cleans", "Builders’ and handover cleaning for new builds and renovation projects.", "#quote"],
 ];
 
 const projects = [
@@ -40,9 +41,9 @@ export default function Home() {
 
       <section className="hero">
         <div className="hero-copy">
-          <div className="eyebrow"><span className="status-dot" /> Property care for homes, rentals &amp; businesses</div>
-          <h1>Carpet, upholstery &amp; window care in Christchurch</h1>
-          <p>Syme helps homeowners, property managers and businesses keep properties clean and ready. Book specialist carpet, upholstery and window care, end-of-tenancy cleaning, or scheduled commercial cleaning—with one local team and a clear quote.</p>
+          <div className="eyebrow"><span className="status-dot" /> Christchurch property care specialists</div>
+          <h1>Specialist carpet, upholstery &amp; window cleaning</h1>
+          <p>Carpet, upholstery and window specialists for homes and businesses. Syme also offers end-of-tenancy and builders’ handover cleans, plus weekly commercial cleaning.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#quote">Get a free quote <span aria-hidden="true">→</span></a>
             <a className="button button-quiet" href="sms:0224221696">Text Daniel</a>
@@ -68,8 +69,8 @@ export default function Home() {
 
       <section className="section services-section" id="services">
         <div className="section-heading">
-          <div><span className="kicker">What we do</span><h2>Three ways we care for properties.</h2></div>
-          <p>Book specialist home care, prepare a rental or building for handover, or arrange regular workplace cleaning. Choose a service and we’ll confirm the scope and price.</p>
+          <div><span className="kicker">Our services</span><h2>Specialist home care, property handovers &amp; commercial cleaning.</h2></div>
+          <p>Choose carpet, upholstery or windows for your property; arrange a move-out or builders’ handover clean; or set up regular commercial cleaning.</p>
         </div>
         <div className="service-grid residential-grid">
           {cleaningServices.map(([number, title, description, href]) => (
@@ -138,7 +139,7 @@ export default function Home() {
       </section>
 
       <footer>
-        <div><Link href="/" className="brand"><span>SYME</span> CLEANING</Link><p>Specialist home care, property handover cleans and weekly commercial cleaning across Christchurch.</p></div>
+        <div><Link href="/" className="brand"><span>SYME</span> CLEANING</Link><p>Carpet, upholstery and window specialists, with property handover and weekly commercial cleaning across Christchurch.</p></div>
         <div className="footer-contact"><a href="tel:0224221696">022 422 1696</a><a href="mailto:daniel@symecleaning.co.nz">daniel@symecleaning.co.nz</a><span>Christchurch · Kaiapoi · Rangiora · Lincoln · Rolleston</span></div>
       </footer>
       <a className="mobile-cta" href="#quote">Get a free quote</a>
