@@ -42,7 +42,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-copy">
           <div className="eyebrow"><span className="status-dot" /> Christchurch property care specialists</div>
-          <h1>Specialist carpet, upholstery &amp; window cleaning</h1>
+          <h1>Specialist carpet, upholstery &amp; window cleaning in Christchurch</h1>
           <p>Carpet, upholstery and window specialists for homes and businesses. Syme also offers end-of-tenancy and builders’ handover cleans, plus weekly commercial cleaning.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#quote">Get a free quote <span aria-hidden="true">→</span></a>
