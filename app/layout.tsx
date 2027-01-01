@@ -5,19 +5,19 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://symecleaning.co.nz"),
   title: {
-    default: "Syme Cleaning | Cleaning Services Christchurch",
+    default: "Syme Cleaning | Property Cleaning Specialists Christchurch",
     template: "%s | Syme Cleaning",
   },
-  description: "Carpet, upholstery, window, move-out, builders’ and commercial cleaning across Christchurch, Kaiapoi, Rangiora, Lincoln and Rolleston.",
+  description: "Specialist carpet, upholstery and window care, plus end-of-tenancy, property handover and weekly commercial cleaning across Christchurch.",
   openGraph: {
-    title: "Syme Cleaning | Specialist cleaning across Christchurch",
-    description: "Carpet, upholstery, window, move-out, builders’ and commercial cleaning across Christchurch and surrounding areas.",
+    title: "Syme Cleaning | Property Cleaning Specialists Christchurch",
+    description: "Carpet, upholstery and window care for homes and workplaces, plus property handover and weekly commercial cleaning.",
     images: ["/og.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Syme Cleaning | Reliable cleaning. Easy booking.",
-    description: "Window, carpet and commercial cleaning across Christchurch and surrounding areas.",
+    title: "Syme Cleaning | Specialist Property Care",
+    description: "Carpet, upholstery and window care, end-of-tenancy cleans and weekly commercial cleaning in Christchurch.",
     images: ["/og.png"],
   },
   icons: {
