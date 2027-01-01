@@ -9,10 +9,9 @@ const reviews = [
 ];
 
 const cleaningServices = [
-  ["01", "Carpet & upholstery", "Professional carpet and fabric furniture cleaning for homes and workplaces.", "/services/carpet-cleaning"],
+  ["01", "Carpet & upholstery", "Specialist carpet and fabric furniture care for homes, rentals and workplaces.", "/services/carpet-cleaning"],
   ["02", "Window cleaning", "Interior and exterior window cleaning for homes and businesses.", "/services/window-cleaning"],
-  ["03", "Move-out & end-of-tenancy", "Move-out cleaning, with carpet and window cleaning available as add-ons.", "/end-of-tenancy-cleaning"],
-  ["04", "Builders’ cleans", "Builders’ and handover cleaning for new builds and renovation projects.", "#quote"],
+  ["03", "Move-out & property handover", "End-of-tenancy cleans for rentals, plus builders’ and project handover cleans.", "/end-of-tenancy-cleaning"],
 ];
 
 const projects = [
@@ -34,16 +33,16 @@ export default function Home() {
       <header className="site-header">
         <Link href="/" className="brand" aria-label="Syme Cleaning home"><span>SYME</span> CLEANING</Link>
         <nav className="desktop-nav" aria-label="Main navigation">
-          <a href="#services">Cleaning services</a><a href="#builders">Builders’ cleans</a><a href="#business">Commercial</a><a href="#projects">Projects</a>
+          <a href="#services">Services</a><a href="#property-handovers">Property handovers</a><a href="#business">Commercial</a><a href="#projects">Projects</a>
         </nav>
         <a className="header-phone" href="tel:0224221696">022 422 1696</a>
       </header>
 
       <section className="hero">
         <div className="hero-copy">
-          <div className="eyebrow"><span className="status-dot" /> Christchurch cleaning specialists</div>
-          <h1>Carpet &amp; window cleaning in Christchurch</h1>
-          <p><strong>Clear from the start.</strong> Professional carpet, upholstery and window cleaning for Christchurch homes, with straightforward quotes and one local point of contact.</p>
+          <div className="eyebrow"><span className="status-dot" /> Property care for homes, rentals &amp; businesses</div>
+          <h1>Carpet, upholstery &amp; window care in Christchurch</h1>
+          <p>Syme helps homeowners, property managers and businesses keep properties clean and ready. Book specialist carpet, upholstery and window care, end-of-tenancy cleaning, or scheduled commercial cleaning—with one local team and a clear quote.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#quote">Get a free quote <span aria-hidden="true">→</span></a>
             <a className="button button-quiet" href="sms:0224221696">Text Daniel</a>
@@ -69,12 +68,12 @@ export default function Home() {
 
       <section className="section services-section" id="services">
         <div className="section-heading">
-          <div><span className="kicker">Cleaning services</span><h2>Choose the service you need.</h2></div>
-          <p>Choose the service you need. We’ll confirm what’s included and give you a clear quote before booking.</p>
+          <div><span className="kicker">What we do</span><h2>Three ways we care for properties.</h2></div>
+          <p>Book specialist home care, prepare a rental or building for handover, or arrange regular workplace cleaning. Choose a service and we’ll confirm the scope and price.</p>
         </div>
         <div className="service-grid residential-grid">
           {cleaningServices.map(([number, title, description, href]) => (
-            <Link className="service-card" id={href === "#quote" ? "builders" : undefined} href={href} key={title}>
+            <Link className="service-card" id={href === "/end-of-tenancy-cleaning" ? "property-handovers" : undefined} href={href} key={title}>
               <span className="service-number">{number}</span><h3>{title}</h3><p>{description}</p><span className="service-link">{href === "#quote" ? "Request a quote" : "View service"} <span aria-hidden="true">→</span></span>
             </Link>
           ))}
@@ -84,8 +83,8 @@ export default function Home() {
       <section className="business-section" id="business">
         <div className="business-copy">
           <span className="kicker kicker-light">For Christchurch businesses</span>
-          <h2>Commercial cleaning that fits your site.</h2>
-          <p>Regular workplace cleaning, with periodic carpet and window care and commercial hard-floor stripping and sealing when needed.</p>
+          <h2>Weekly commercial cleaning on a clear scope.</h2>
+          <p>Regular workplace cleaning for offices, retail and facilities. We agree the tasks, schedule and price after a site walkthrough.</p>
           <div className="business-actions">
             <Link className="button business-button" href="/services/commercial-cleaning">Explore commercial cleaning <span aria-hidden="true">→</span></Link>
             <a className="business-text-link" href="#quote">Book a free site walkthrough</a>
@@ -139,7 +138,7 @@ export default function Home() {
       </section>
 
       <footer>
-        <div><Link href="/" className="brand"><span>SYME</span> CLEANING</Link><p>Carpet, upholstery, window, move-out, builders’ and commercial cleaning in Christchurch.</p></div>
+        <div><Link href="/" className="brand"><span>SYME</span> CLEANING</Link><p>Specialist home care, property handover cleans and weekly commercial cleaning across Christchurch.</p></div>
         <div className="footer-contact"><a href="tel:0224221696">022 422 1696</a><a href="mailto:daniel@symecleaning.co.nz">daniel@symecleaning.co.nz</a><span>Christchurch · Kaiapoi · Rangiora · Lincoln · Rolleston</span></div>
       </footer>
       <a className="mobile-cta" href="#quote">Get a free quote</a>
